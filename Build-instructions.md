@@ -20,7 +20,9 @@ So far so good, next we need to enable I2C so that we can read the sensors.
 `sudo raspi-config `
 ...select Advanced options -> I2C config and enable I2C
 Now that everything is ready we can install the hotspot code.  
-Using secure copy c:\hotspotCode\hotspot.tar to /home/pi  
+Now navigate to /home/pi and type the following command:
+`git clone https://github.com/Thingitude/Hotspot.git'
+and then follow the instructions on screen (You will need a github account for this)
 Once it has copied across:  
 
 `tar -xvf hotspot.tar`  
