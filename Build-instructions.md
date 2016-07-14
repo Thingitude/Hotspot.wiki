@@ -30,6 +30,7 @@ Once it has copied across:
 `#Autorun the Reading Hotspot monitor script`  
 `sudo /home/pi/Hotspot/HotspotMonitor.sh 2>/var/log/hotspot.log &`  
 
-Ok, now we need to give the Pi a static IP address.  We are using 169.254.74.1n where n is your hotspot number.  The static IP address is important because you'll want to connect to it from your laptop.
+Ok, now we need to give the Pi a static IP address.  We are using 169.254.74.1n where n is your hotspot number.  The static IP address is important because you'll want to connect to it from your laptop.  
+
 `sudo echo " ip=169.254.74.1n" >> /boot/cmdline.txt`  <--- Note the space before "ip="
 That’s it!  Turn it all off, plug in the radio and sensor boards and turn it on again.  Ta da!
