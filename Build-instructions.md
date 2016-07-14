@@ -15,11 +15,13 @@ It’s time to install the various packages we need:
 `sudo apt-get install tshark`  
 `sudo apt-get install wiringPi`  
 
-So far so good, next we need to enable I2C so that we can read the sensors.
+So far so good, next we need to enable I2C so that we can read the sensors.  
 
 `sudo raspi-config `
 ...select Advanced options -> I2C config and enable I2C
-Now that everything is ready we can install the hotspot code.  Using secure copy c:\hotspotCode\hotspot.tar to /home/pi
+Now that everything is ready we can install the hotspot code.  
+Using secure copy c:\hotspotCode\hotspot.tar to /home/pi  
+Once it has copied across:  
 
 `tar -xvf hotspot.tar`  
 `sudo vi /etc/rc.local` 
