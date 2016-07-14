@@ -1,4 +1,6 @@
 # Hotspot devices
+
+Click here for [[Build instructions]]
 The current prototype is based on a Raspberry Pi 2 with:
 * a WiFi dongle - one of [these with the Ralink chipset](https://www.amazon.co.uk/gp/product/B00JZFT3VS/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1), capable of running in monitor mode
 * temperature sensor - from the [Sunfounder sensor kit](https://www.sunfounder.com/starterkit/rpi/sensor-kit.html)
