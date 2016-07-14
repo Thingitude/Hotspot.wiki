@@ -1,9 +1,9 @@
 # Hotspot build instructions
 
 Get your Pi up and running and configure the wifi dongle so it connects to the network.  Call your Pi hotspotn where n is the next number. Set the timezone, keyboard etc and change the password to 2Hot2handle
-When you’ve got it working upgrade the operating system.  Open up a command line window:
-    sudo apt-get update
-    sudo apt-get dist-upgrade
+When you’ve got it working upgrade the operating system.  Open up a command line window:  
+`sudo apt-get update`  
+`sudo apt-get dist-upgrade`  
 This takes FOREVER, so find something else to do.  When it’s done, reboot the Pi.  Using your laptop’s Teraterm software, open a SSH window to your device (which you named hotspotn) and then login to get a command line terminal up.  
 It’s time to install the various packages we need:
 
