@@ -27,7 +27,6 @@ Now navigate to /home/pi with the cd command and then type the following command
 and then follow the instructions on screen (You will need a github account for this)
 Once it has copied across:  
 
-`tar -xvf hotspot.tar`  
 `sudo vi /etc/rc.local` 
 ...and add the following 2 lines at the start (after the comments):
 
@@ -36,5 +35,7 @@ Once it has copied across:
 
 Ok, now we need to give the Pi a static IP address.  We are using 169.254.74.1n where n is your hotspot number.  The static IP address is important because you'll want to connect to it from your laptop.  
 
-`sudo echo " ip=169.254.74.1n" >> /boot/cmdline.txt`  <--- Note the space before "ip="
+`sudo vi /boot/cmdline.txt`  
+and add " ip=169.254.74.1n" where n is your hotspot number, to the end of the line (don't include the quotes).
+
 That’s it!  Turn it all off, plug in the radio and sensor boards and turn it on again.  Ta da!
