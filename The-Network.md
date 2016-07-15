@@ -20,4 +20,4 @@ The way that this works is:
 # Diagram
 Here is a diagram of the whole network. It also includes a sequence of each of the programs that are run at each stage on the left hand side.
 
-![](https://s32.postimg.org/ktji3gobp/Network_Design_1.png)
+![](http://thingitude.com/hotspot/img/NetworkDiagram.png)
