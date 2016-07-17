@@ -18,3 +18,16 @@ For information on the physical device go to [[Hotspot devices]]
 For information on the server go to [[Hotspot server]]  
 For information on the apps go to [[Hotspot apps]]  
 
+#The Team
+The team is led by Mark Stanley and is:
+* Kieron Cardall
+* Sam Kimbinyi
+* Simon Light
+* Tom Helyer
+
+#Thanks
+Many people and organisations have helped bring this project to life.  In particular we are grateful to:
+[Reading 2016 Year of Culture](http://www.reading2016.org.uk/) - for part-funding the project
+[The Things Network](http://thethingsnetwork.org) - this project sends all its sensor data over The Things Network
+[GROW@GreenPark](https://growgreenpark.spaces.nexudus.com/en) - massive thanks to Louize and the team for giving us the office space and a base for our project
+Ant, Ferg, Peter and Tom for donating 4 laptops to the quest!  Without you we wouldn't have anything on which to write the code
