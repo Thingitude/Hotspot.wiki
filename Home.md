@@ -31,4 +31,5 @@ Many people and organisations have helped bring this project to life.  In partic
 * [The Things Network](http://thethingsnetwork.org) - this project sends all its sensor data over The Things Network
 * [GROW@GreenPark](https://growgreenpark.spaces.nexudus.com/en) - massive thanks to Louize and the team for giving us the office space and a base for our project
 * Ant, Ferg, Peter and Tom for donating 4 laptops to the quest!  Without you we wouldn't have anything on which to write the code
+* [UTC Reading](http://www.utcreading.co.uk/) for donating 4 students!  Reading is blessed with a fantastic technical college and staff who encourage their students to get invloved in the wider community
 * Friends from TTN Reading, TTN Thatcham, rLab, Reading Geek Night and so many virtual friends on the TTN forum - who are phenomenally generous with their time, advice, support and encouragement
