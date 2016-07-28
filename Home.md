@@ -17,6 +17,7 @@ The apps use the data from the server to show venue owners how busy their venue 
 For information on the physical device go to [[Hotspot devices]]  
 For information on the server go to [[Hotspot server]]  
 For information on the apps go to [[User story]]  
+For the current end-to-end flow go to [[The network]]
 
 #The Team
 The team is led by Mark Stanley and is:
