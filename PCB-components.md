@@ -7,6 +7,7 @@
 * R6 - 1M  
 * R7 - 100  
 * R8 - 100  
+
 ## Capacitors
 * C1 - 0.1uf  
 * C2 - 0.01uf  
