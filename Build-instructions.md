@@ -39,3 +39,5 @@ Ok, now we need to give the Pi a static IP address.  We are using 169.254.74.1n 
 and add " ip=169.254.74.1n" where n is your hotspot number, to the end of the line (don't include the quotes).
 
 That’s it!  Turn it all off, plug in the radio and sensor boards and turn it on again.  Ta da!
+
+## https://elementztechblog.wordpress.com/2015/08/08/real-time-clock-rtc-interfacing-with-raspberrypi/
